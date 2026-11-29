@@ -1,0 +1,67 @@
+# All engineering settings are fictional simulator inputs, independent of the decision gates.
+variants_per_family: 20
+held_out_per_family: 10
+noisy_note:
+  upper_chance: 0.12
+  typo_chance: 0.08
+  empty_chance: 0.025
+  replacements: {battery: batt, eclipse: eclps, observed: obser ved, nominal: nomnal}
+extra_misleading: {family: bus_undervoltage_hard, count: 6}
+nominal:
+  bus_voltage: [27.3, 0.15, 0.18, 0.035]
+  solar_power: [63, 4.0, 5.0, 0.9]
+  battery_temp: [22.0, 1.2, 0.8, 0.06]
+  link_margin: [6.0, 0.35, 6.0, 0.15]
+  pointing_error: [0.18, 0.04, 0.12, 0.015]
+  bus_current: [1.8, 0.1, 0.12, 0.025]
+digits: 2
+reset_initial: [0, 50]
+event_jitter_slots: 2
+elevation_jitter_slots: 0.12
+event:
+  start: 11
+  end: 18
+  eclipse_watts: [2.0, 5.0]
+  eclipse_bus: 25.05
+  eclipse_gradient: 0.04
+  shadow_current_gain: 0.022
+  sag: 24.75
+  warm_plateau: 41.4
+  hot_plateau: 50.2
+  thermal_base: 23.0
+  thermal_ramp_slots: 8
+  spike: 50.0
+  hard_bus: 22.1
+  hard_shoulder: 24.7
+  hard_slot: 17
+  low_margin: 2.1
+  fade_slots: 4
+  pointing_fault: 3.3
+  link_loss_per_degree: 3.6
+  pointing_fade_floor: 0.8
+  drift_single_drop: 0.38
+  reset_step: 3
+  gap_start: 18
+  gap_slots: 4
+  projection_last_slots: 8
+  projection_start: 25.3
+  projection_step: 0.19
+  noise_scale: 0.10
+demo:
+  - [DEMO-1, "GS-101 eclipse exit", eclipse_dip_with_note, "eclipse exit, bus dipped, recovered."]
+  - [DEMO-2, "GS-102 bus undervoltage", bus_undervoltage_hard, "All nominal."]
+  - [DEMO-3, "GS-104 note changes the decision", resets_text_only, "No resets observed."]
+  - [DEMO-4, "GS-107 genuinely uncertain", nominal_clean, "might be a bit low, not sure"]
+  - [DEMO-5, "GS-109 single-sample spike", single_sample_spike_hard, "No resets observed."]
+  - [DEMO-6, "GS-111 link fade", link_fade_station, "No resets observed."]
+demo_uncertain: {tail: [26.40,26.25,26.10,25.95,25.80,25.65], gaps: [6,7,8]}
+demo_link: {start: 13, slots: 3, weak: 2.3, station_pointing: 0.2}
+sequence:
+  length: 14
+  onset: 4
+  spacecraft: {ORI-A: healthy, ORI-B: bus_voltage, ORI-C: battery_temp, ORI-D: link_margin}
+  change_per_pass: {bus_voltage: -0.15, battery_temp: 0.50, link_margin: -0.26}
+  minimum_prefix: 5
+  minimum_direction_agreement: 0.65
+  minimum_change: {bus_voltage: -0.65, battery_temp: 2.4, link_margin: -1.2}
+

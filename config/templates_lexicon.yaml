@@ -1,0 +1,27 @@
+quiet:
+  - "No resets observed."
+  - "No anomalies observed."
+  - "Yesterday's reset resolved. No resets observed."
+  - "If it resets again, call me. No resets observed."
+eclipse:
+  - "Eclipse exit, bus dipped, recovered."
+  - "Expected eclipse. Voltage recovered."
+  - "Eclps exit. Bus recovered."
+shorthand:
+  - "LGA steady. Batt quiet."
+  - "Bird green. Downlink A-OK."
+link:
+  - "Link margin low."
+  - "Weak link. Check station logs."
+reset:
+  - "Repeated resets observed."
+  - "Saw two resets."
+alarm:
+  - "Battery too hot. Please escalate."
+  - "Suspected thermal issue."
+observe:
+  - "No resets observed."
+  - "After momentum dump. No resets observed."
+calm:
+  - "All nominal."
+

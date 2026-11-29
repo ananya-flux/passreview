@@ -1,0 +1,14 @@
+# Synthetic robustness experiments and nominal-only novelty baseline.
+noise_bounds: {bus_voltage: 0.05, bus_current: 0.02, battery_temp: 0.1, solar_power: 0.5, link_margin: 0.1, pointing_error: 0.02}
+min_typo_word_length: 4
+reference_contacts: 160
+trees: 80
+training_outlier_fraction: 0.05
+min_feature_coverage: 0.8
+features:
+  bus_voltage: min
+  bus_current: max
+  battery_temp: max
+  solar_power: min
+  link_margin: min
+  pointing_error: max

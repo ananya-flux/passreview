@@ -1,0 +1,22 @@
+# Membership, intent and labels were fixed before evaluation.
+families:
+  nominal_clean: [ROUTINE, core, quiet, Clean contact with adequate coverage.]
+  eclipse_dip_benign: [ROUTINE, core, quiet, Shadow-related power dip with measured recovery.]
+  eclipse_dip_with_note: [ROUTINE, core, eclipse, Shadow and recovery agree with the operator.]
+  benign_shorthand_note: [ROUTINE, core, shorthand, Shorthand describes an uneventful contact.]
+  slow_drift_within_gate: [ROUTINE, core, quiet, Small change stays inside the single-pass operating envelope.]
+  link_fade_station: [WATCH, core, link, Weak link while pointing stays steady.]
+  resets_text_only: [WATCH, core, reset, Reset claim requires checking an absent event counter.]
+  packet_gaps: [WATCH, core, quiet, Missing packets leave a material coverage gap.]
+  alarmed_note_clean_telemetry: [WATCH, core, alarm, Uncorroborated operator concern needs follow-up.]
+  bus_sag_trend: [WATCH, core, observe, Sustained bus sag without a persistent decline.]
+  battery_heating_trend: [WATCH, core, observe, Sustained moderate heating.]
+  link_fade_pointing: [REVIEW, core, link, Pointing error and weak link coincide.]
+  resets_numeric_burst: [REVIEW, core, observe, Counter records multiple resets.]
+  multi_channel_trend: [REVIEW, core, observe, Sustained independent power and temperature excursions.]
+  projected_breach: [REVIEW, core, observe, Sustained decline projects to the bus limit within the forecast horizon.]
+  bus_undervoltage_hard: [URGENT, core, observe, Recorded bus undervoltage requires immediate review.]
+  battery_overtemp_hard: [URGENT, core, observe, Recorded extreme battery temperature requires immediate review.]
+  single_sample_spike_hard: [URGENT, extension, observe, Single extreme reading warrants immediate independent verification.]
+  calm_note_with_fault: [URGENT, extension, calm, General reassurance conflicts with a measured voltage event.]
+

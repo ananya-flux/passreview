@@ -1,0 +1,28 @@
+# All values are fictional operator policy parameters, expressed in channel units.
+soft:
+  bus_voltage: {value: 25.5, op: "<=", action: "Check the power balance and bus voltage history."}
+  battery_temp: {value: 38.0, op: ">=", action: "Check the thermal history and independent temperature sensor."}
+  link_margin: {value: 3.0, op: "<=", action: "Check station logs and antenna performance."}
+persistence: 3
+min_coverage: 0.8
+gap_slots: 3
+always_decisive: [bus_voltage, battery_temp, solar_power, link_margin]
+optional: [bus_current, pointing_error, reset_counter]
+shadow_max_w: 8.0
+recovery_min_v: 26.0
+recovery_min_w: 25.0
+recovery_slots: 3
+pointing_high_deg: 1.0
+reset_burst: 3
+forecast_seconds: 1800
+forecast_min_samples: 5
+forecast_min_r2: 0.75
+sensitivity_fraction: 0.05
+flatline_samples: 8
+spike_min_jump: {battery_temp: 8.0, bus_voltage: 2.0}
+spike_neighbor_tolerance: {battery_temp: 1.0, bus_voltage: 0.5}
+physics_voltage_epsilon: 0.05
+physics_current_epsilon: 0.05
+counterfactual_healthy_voltage: 27.2
+counterfactual_healthy_power: 63.0
+counterfactual_low_voltage: 24.0

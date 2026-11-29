@@ -1,0 +1,22 @@
+# Freeze before the test-era paraphrase file is authored.
+aliases: {batt: battery, eclps: eclipse, ecl: eclipse, lga: antenna, rst: reset, rsts: resets, volt: voltage, temp: temperature, resests: resets, temprature: temperature, resset: reset, nomnal: nominal, esc: escalate}
+negation_window: 4
+negators: [no, never, not, without, "didn't", "wasn't", "weren't", "hasn't", "isn't"]
+post_negation: ["not seen", "not observed", "not detected", "ruled out"]
+ambiguous: ["cannot rule out", "can't rule out", "not sure whether", "cannot exclude", "not necessarily"]
+hedges: ["might", "may", "maybe", "possible", "possibly", "suspect", "suspected", "not sure", "uncertain", "seems"]
+past: ["yesterday", "previous pass", "prior pass", "last shift", "resolved previously"]
+conditional: ["if", "should it", "in case", "unless", "would"]
+calm: ["all nominal", "nominal", "routine pass", "quiet pass", "pass clean", "pass was clean", "all clear", "no issues", "no concerns", "no anomalies", "systems green", "quiet contact"]
+context: {"eclipse": ["eclipse", "shadow exit"], "momentum dump": ["momentum dump"]}
+recovery: ["recovered", "recover", "recovery confirmed"]
+reset: ["reset", "resets", "reboot", "reboots", "rebooted"]
+sensor: ["sensor suspect", "suspect sensor", "sensor faulty", "sensor unreliable", "sensor fault"]
+alarm: ["alarmed", "unexpected", "alarm", "escalate", "critical", "urgent", "alarm raised", "investigate immediately", "warning"]
+subsystems:
+  power: ["voltage", "bus", "array", "power", "undervoltage"]
+  thermal: ["temperature", "thermal", "battery hot", "overheat", "overheating", "overtemp", "heating"]
+  link: ["link", "margin", "antenna", "downlink", "signal"]
+  attitude: ["pointing", "attitude", "adcs"]
+symptoms: ["low", "dip", "dipped", "sag", "sagging", "hot", "high", "rising", "heating", "weak", "fade", "faded", "degraded", "excursion", "lost", "unstable", "drop", "dropping", "overheat", "overheating", "overtemp", "undervoltage", "off", "fault"]
+support: ["check station logs", "check attitude", "battery quiet", "antenna steady", "not sure", "near loss of signal"]

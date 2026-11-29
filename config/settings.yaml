@@ -1,0 +1,13 @@
+seed: 12123
+slots: 30
+cadence: 20
+demo_target_seconds: 390
+min_override_reason: 10
+channels:
+  bus_voltage: V
+  bus_current: A
+  battery_temp: C
+  solar_power: W
+  link_margin: dB
+  pointing_error: deg
+  reset_counter: count

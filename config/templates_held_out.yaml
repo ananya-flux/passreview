@@ -1,0 +1,9 @@
+# Written after the development lexicon was frozen (SHA-256 recorded in DATA_CARD).
+quiet: ["No issues reported this contact.", "Telemetry looked uneventful.", "Carrier acquired; nothing to chase.", "Previous reboot closed on the prior shift."]
+eclipse: ["Solar output returned after shadow. Bus came back too.", "Shadow egress complete; power is back.", "Battery recovered after eclipse."]
+shorthand: ["Bird OK; all grn on LOS.", "Q-pass. EPS looks okay.", "NTR on the board."]
+link: ["Carrier margin faded during visibility.", "Downlink link margin low.", "Reception thinned at mid-contact."]
+reset: ["The flight computer started over more than once.", "Two restarts logged by console.", "Saw repeated resets during contact."]
+alarm: ["The pack feels hotter than its trace suggests.", "Suspect a battery thermal issue. Verify now.", "This bus looks sick; request duty engineer."]
+observe: ["No reset seen during this window.", "Reading captured at station.", "No resets observed during the contact."]
+calm: ["A quiet watch from here.", "All systems look good to this console.", "Nominal from my seat."]

@@ -1,0 +1,11 @@
+# Fictional spacecraft assumptions. Inclusive measured limits never move.
+bus_voltage:
+  value: 22.5
+  op: "<="
+  unit: V
+  action: "Escalate now to the power lead and request an independent voltage check."
+battery_temp:
+  value: 48.0
+  op: ">="
+  unit: C
+  action: "Escalate now to the thermal lead and request an independent temperature check."

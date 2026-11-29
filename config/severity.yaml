@@ -1,0 +1,24 @@
+ROUTINE:
+  rank: 0
+  color: "#4FD1A5"
+  icon: "●"
+  action: "Continue routine monitoring and retain the pass for comparison."
+  rationale: "Observed values and available context support the expected pass state."
+WATCH:
+  rank: 1
+  color: "#F2C14E"
+  icon: "△"
+  action: "Investigate the exception or obtain the missing evidence at the next contact."
+  rationale: "One sustained exception or an unresolved observation warrants a targeted check."
+REVIEW:
+  rank: 2
+  color: "#F28C38"
+  icon: "◆"
+  action: "Investigate this shift with the subsystem engineer and prepare a contingency."
+  rationale: "Independent signals, a reset burst or a projected crossing warrants same-shift review."
+URGENT:
+  rank: 3
+  color: "#FF5C6C"
+  icon: "!"
+  action: "Escalate the measured hard-limit crossing immediately."
+  rationale: "One recorded boundary crossing requires immediate independent verification."
