@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+*.log
+data/audit/
+data/passes.json
+data/sequences.json
