@@ -1,0 +1,2621 @@
+{
+  "original": [
+    {
+      "id": "C01",
+      "reason": "Steady contact",
+      "expected": "Routine",
+      "note": "No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "reason": "An affirmative note adds a current event",
+      "expected": "Watch",
+      "note": "Repeated resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "reason": "Prior-pass events explicitly resolved",
+      "expected": "Routine",
+      "note": "Yesterday we saw repeated resets. Today the pass was clean. No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "reason": "Affirmative clause after a negation",
+      "expected": "Watch",
+      "note": "No temperature excursion, but repeated resets observed near loss of signal.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "reason": "Unexpected boot banners in a paraphrase",
+      "expected": "Watch",
+      "note": "Bus nominal. The start-up banner appeared three times this pass without a planned restart.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "reason": "Hard boundary with a calm note",
+      "expected": "Urgent",
+      "note": "All nominal.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 22.5,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "reason": "Just outside the hard region for one sample",
+      "expected": "Routine",
+      "note": "No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 22.51,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "reason": "Thermal breach and loss of final evidence",
+      "expected": "Urgent",
+      "note": "No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 49,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": null,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": null,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "reason": "An isolated mid-pass missing link sample",
+      "expected": "Routine",
+      "note": "No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": null
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "reason": "Final voltage missing despite recovery claim",
+      "expected": "Watch",
+      "note": "Voltage recovered.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": null,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "reason": "Low bus persists under healthy array power",
+      "expected": "Watch",
+      "note": "No resets observed.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 25.2,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 25.1,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 25,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "reason": "Hypothetical event in a handover instruction",
+      "expected": "Routine",
+      "note": "All nominal. If repeated resets occur next pass, call the console lead.",
+      "rows": [
+        {
+          "t": 0,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 20,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 40,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 60,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 80,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 100,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 120,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 140,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 160,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 180,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 200,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 220,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 240,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 260,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 280,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 300,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 320,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 340,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 360,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 380,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 400,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 420,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 440,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 460,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 480,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 500,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 520,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 540,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 560,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        },
+        {
+          "t": 580,
+          "voltage": 27,
+          "temperature": 22,
+          "power": 70,
+          "link": 12
+        }
+      ]
+    }
+  ],
+  "student_additions": []
+}
