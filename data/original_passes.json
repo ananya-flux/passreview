@@ -1,0 +1,870 @@
+[
+  {
+    "id": "GS-101",
+    "title": "Eclipse exit",
+    "note": "Expected eclipse. Voltage recovered.",
+    "rows": [
+      {
+        "t": 0,
+        "voltage": 27.17,
+        "temperature": 21.24,
+        "power": 65.39,
+        "link": 5.49
+      },
+      {
+        "t": 20,
+        "voltage": 27.33,
+        "temperature": 21.58,
+        "power": 68.12,
+        "link": 6.53
+      },
+      {
+        "t": 40,
+        "voltage": 27.27,
+        "temperature": 21.98,
+        "power": 66.98,
+        "link": 7.56
+      },
+      {
+        "t": 60,
+        "voltage": 27.22,
+        "temperature": 21.95,
+        "power": 68.04,
+        "link": 7.9
+      },
+      {
+        "t": 80,
+        "voltage": 27.22,
+        "temperature": 22.28,
+        "power": 68.76,
+        "link": 8.63
+      },
+      {
+        "t": 100,
+        "voltage": 27.35,
+        "temperature": 22.53,
+        "power": 69.46,
+        "link": 9.2
+      },
+      {
+        "t": 120,
+        "voltage": 27.35,
+        "temperature": 22.31,
+        "power": 68.79,
+        "link": 10.46
+      },
+      {
+        "t": 140,
+        "voltage": 27.32,
+        "temperature": 22.65,
+        "power": 70.48,
+        "link": 10.77
+      },
+      {
+        "t": 160,
+        "voltage": 27.43,
+        "temperature": 22.77,
+        "power": 69.26,
+        "link": 11.38
+      },
+      {
+        "t": 180,
+        "voltage": 27.43,
+        "temperature": 22.89,
+        "power": 71.81,
+        "link": 11.2
+      },
+      {
+        "t": 200,
+        "voltage": 27.37,
+        "temperature": 23.01,
+        "power": 71.08,
+        "link": 11.99
+      },
+      {
+        "t": 220,
+        "voltage": 27.45,
+        "temperature": 22.9,
+        "power": 70.32,
+        "link": 12.63
+      },
+      {
+        "t": 240,
+        "voltage": 25.22,
+        "temperature": 23.24,
+        "power": 3.14,
+        "link": 12.41
+      },
+      {
+        "t": 260,
+        "voltage": 25.16,
+        "temperature": 23.28,
+        "power": 4.09,
+        "link": 12.86
+      },
+      {
+        "t": 280,
+        "voltage": 25.15,
+        "temperature": 23.04,
+        "power": 2.41,
+        "link": 12.53
+      },
+      {
+        "t": 300,
+        "voltage": 24.98,
+        "temperature": 23.06,
+        "power": 3.63,
+        "link": 12.48
+      },
+      {
+        "t": 320,
+        "voltage": 25,
+        "temperature": 22.74,
+        "power": 4.16,
+        "link": 12.54
+      },
+      {
+        "t": 340,
+        "voltage": 24.89,
+        "temperature": 22.72,
+        "power": 4.58,
+        "link": 12.1
+      },
+      {
+        "t": 360,
+        "voltage": 24.92,
+        "temperature": 22.14,
+        "power": 2.94,
+        "link": 12.19
+      },
+      {
+        "t": 380,
+        "voltage": 24.71,
+        "temperature": 22.36,
+        "power": 3,
+        "link": 12.17
+      },
+      {
+        "t": 400,
+        "voltage": 24.66,
+        "temperature": 22.21,
+        "power": 3.76,
+        "link": 11.75
+      },
+      {
+        "t": 420,
+        "voltage": 24.62,
+        "temperature": 21.91,
+        "power": 4.67,
+        "link": 11.48
+      },
+      {
+        "t": 440,
+        "voltage": 27.33,
+        "temperature": 22.42,
+        "power": 71.24,
+        "link": 10.43
+      },
+      {
+        "t": 460,
+        "voltage": 27.32,
+        "temperature": 22.76,
+        "power": 68.83,
+        "link": 9.84
+      },
+      {
+        "t": 480,
+        "voltage": 27.24,
+        "temperature": 22.07,
+        "power": 70,
+        "link": 9.84
+      },
+      {
+        "t": 500,
+        "voltage": 27.18,
+        "temperature": 22.14,
+        "power": 67.16,
+        "link": 8.51
+      },
+      {
+        "t": 520,
+        "voltage": 27.16,
+        "temperature": 22.15,
+        "power": 68.42,
+        "link": 7.94
+      },
+      {
+        "t": 540,
+        "voltage": 27.3,
+        "temperature": 21.5,
+        "power": 66.27,
+        "link": 7.28
+      },
+      {
+        "t": 560,
+        "voltage": 27.15,
+        "temperature": 21.54,
+        "power": 67.82,
+        "link": 6.87
+      },
+      {
+        "t": 580,
+        "voltage": 27.15,
+        "temperature": 21.18,
+        "power": 66.15,
+        "link": 6.21
+      }
+    ]
+  },
+  {
+    "id": "GS-102",
+    "title": "Bus undervoltage",
+    "note": "All nominal.",
+    "rows": [
+      {
+        "t": 0,
+        "voltage": 27.18,
+        "temperature": 21.31,
+        "power": 64.48,
+        "link": 5.88
+      },
+      {
+        "t": 20,
+        "voltage": 27.31,
+        "temperature": 21.56,
+        "power": 65.14,
+        "link": 6.93
+      },
+      {
+        "t": 40,
+        "voltage": 27.21,
+        "temperature": 22.22,
+        "power": 63.68,
+        "link": 6.87
+      },
+      {
+        "t": 60,
+        "voltage": 27.32,
+        "temperature": 22.29,
+        "power": 64.93,
+        "link": 8.17
+      },
+      {
+        "t": 80,
+        "voltage": 27.2,
+        "temperature": 22.36,
+        "power": 64.29,
+        "link": 8.33
+      },
+      {
+        "t": 100,
+        "voltage": 27.36,
+        "temperature": 22.29,
+        "power": 64.63,
+        "link": 9.73
+      },
+      {
+        "t": 120,
+        "voltage": 27.3,
+        "temperature": 22.46,
+        "power": 67.49,
+        "link": 10.09
+      },
+      {
+        "t": 140,
+        "voltage": 27.36,
+        "temperature": 22.88,
+        "power": 66.14,
+        "link": 10.22
+      },
+      {
+        "t": 160,
+        "voltage": 27.41,
+        "temperature": 22.94,
+        "power": 65.58,
+        "link": 11.29
+      },
+      {
+        "t": 180,
+        "voltage": 27.24,
+        "temperature": 23,
+        "power": 68.33,
+        "link": 11.71
+      },
+      {
+        "t": 200,
+        "voltage": 27.27,
+        "temperature": 23.04,
+        "power": 67.93,
+        "link": 12.35
+      },
+      {
+        "t": 220,
+        "voltage": 27.39,
+        "temperature": 23.33,
+        "power": 68.23,
+        "link": 11.9
+      },
+      {
+        "t": 240,
+        "voltage": 27.36,
+        "temperature": 23.52,
+        "power": 67.01,
+        "link": 12.22
+      },
+      {
+        "t": 260,
+        "voltage": 27.41,
+        "temperature": 23.37,
+        "power": 68.47,
+        "link": 12.4
+      },
+      {
+        "t": 280,
+        "voltage": 27.44,
+        "temperature": 23.38,
+        "power": 67.66,
+        "link": 12.72
+      },
+      {
+        "t": 300,
+        "voltage": 27.25,
+        "temperature": 23.71,
+        "power": 66.87,
+        "link": 13.18
+      },
+      {
+        "t": 320,
+        "voltage": 24.19,
+        "temperature": 23.49,
+        "power": 68.53,
+        "link": 12.73
+      },
+      {
+        "t": 340,
+        "voltage": 22.1,
+        "temperature": 23.26,
+        "power": 67.66,
+        "link": 12.29
+      },
+      {
+        "t": 360,
+        "voltage": 24.12,
+        "temperature": 23.31,
+        "power": 67.36,
+        "link": 12.4
+      },
+      {
+        "t": 380,
+        "voltage": 27.23,
+        "temperature": 23.5,
+        "power": 66.72,
+        "link": 11.89
+      },
+      {
+        "t": 400,
+        "voltage": 27.42,
+        "temperature": 22.92,
+        "power": 65.96,
+        "link": 11.76
+      },
+      {
+        "t": 420,
+        "voltage": 27.38,
+        "temperature": 23.28,
+        "power": 66.48,
+        "link": 10.7
+      },
+      {
+        "t": 440,
+        "voltage": 27.38,
+        "temperature": 22.83,
+        "power": 67.91,
+        "link": 10.92
+      },
+      {
+        "t": 460,
+        "voltage": 27.38,
+        "temperature": 22.95,
+        "power": 66.98,
+        "link": 9.9
+      },
+      {
+        "t": 480,
+        "voltage": 27.39,
+        "temperature": 22.33,
+        "power": 66.84,
+        "link": 8.96
+      },
+      {
+        "t": 500,
+        "voltage": 27.33,
+        "temperature": 22.21,
+        "power": 65.56,
+        "link": 8.39
+      },
+      {
+        "t": 520,
+        "voltage": 27.34,
+        "temperature": 22.38,
+        "power": 64.18,
+        "link": 7.68
+      },
+      {
+        "t": 540,
+        "voltage": 27.3,
+        "temperature": 21.84,
+        "power": 63.89,
+        "link": 7.37
+      },
+      {
+        "t": 560,
+        "voltage": 27.2,
+        "temperature": 21.88,
+        "power": 64.04,
+        "link": 6.13
+      },
+      {
+        "t": 580,
+        "voltage": 27.13,
+        "temperature": 21.75,
+        "power": 62.11,
+        "link": 5.51
+      }
+    ]
+  },
+  {
+    "id": "GS-103",
+    "title": "Interrupted downlink",
+    "note": "Expected eclipse.",
+    "rows": [
+      {
+        "t": 0,
+        "voltage": 27.19,
+        "temperature": 21.94,
+        "power": 60.57,
+        "link": 5.37
+      },
+      {
+        "t": 20,
+        "voltage": 27.29,
+        "temperature": 22.1,
+        "power": 59.16,
+        "link": 6.44
+      },
+      {
+        "t": 40,
+        "voltage": 27.14,
+        "temperature": 22.46,
+        "power": 60.38,
+        "link": 7.07
+      },
+      {
+        "t": 60,
+        "voltage": 27.2,
+        "temperature": 22.63,
+        "power": 61.82,
+        "link": 8.44
+      },
+      {
+        "t": 80,
+        "voltage": 27.17,
+        "temperature": 22.44,
+        "power": 62.83,
+        "link": 8.94
+      },
+      {
+        "t": 100,
+        "voltage": 27.38,
+        "temperature": 22.61,
+        "power": 62.8,
+        "link": 9.37
+      },
+      {
+        "t": 120,
+        "voltage": 27.25,
+        "temperature": 23.17,
+        "power": 63.18,
+        "link": 9.72
+      },
+      {
+        "t": 140,
+        "voltage": 27.39,
+        "temperature": 23.12,
+        "power": 64.81,
+        "link": 10.58
+      },
+      {
+        "t": 160,
+        "voltage": 27.39,
+        "temperature": 23.12,
+        "power": 64.89,
+        "link": 11.2
+      },
+      {
+        "t": 180,
+        "voltage": 27.28,
+        "temperature": 23.66,
+        "power": 64.85,
+        "link": 11.31
+      },
+      {
+        "t": 200,
+        "voltage": 27.4,
+        "temperature": 23.64,
+        "power": 64.77,
+        "link": 11.8
+      },
+      {
+        "t": 220,
+        "voltage": 27.34,
+        "temperature": 23.75,
+        "power": 66.14,
+        "link": 12.07
+      },
+      {
+        "t": 240,
+        "voltage": 25.21,
+        "temperature": 23.8,
+        "power": 2.72,
+        "link": 12.94
+      },
+      {
+        "t": 260,
+        "voltage": 25.16,
+        "temperature": 23.57,
+        "power": 4.38,
+        "link": 13.13
+      },
+      {
+        "t": 280,
+        "voltage": 25.08,
+        "temperature": 23.35,
+        "power": 3.51,
+        "link": 12.94
+      },
+      {
+        "t": 300,
+        "voltage": 25.07,
+        "temperature": 23.2,
+        "power": 4.42,
+        "link": 13.11
+      },
+      {
+        "t": 320,
+        "voltage": 24.92,
+        "temperature": 23.21,
+        "power": 3.34,
+        "link": 12.56
+      },
+      {
+        "t": 340,
+        "voltage": 24.97,
+        "temperature": 22.81,
+        "power": 4.3,
+        "link": 12.8
+      },
+      {
+        "t": 360,
+        "voltage": 24.78,
+        "temperature": 22.77,
+        "power": 3.15,
+        "link": 12.33
+      },
+      {
+        "t": 380,
+        "voltage": 24.82,
+        "temperature": 22.93,
+        "power": 3.41,
+        "link": 12.4
+      },
+      {
+        "t": 400,
+        "voltage": 24.78,
+        "temperature": 22.57,
+        "power": 2.48,
+        "link": 11.59
+      },
+      {
+        "t": 420,
+        "voltage": 24.64,
+        "temperature": 22.22,
+        "power": 4.11,
+        "link": 10.98
+      },
+      {
+        "t": 440,
+        "voltage": null,
+        "temperature": 22.92,
+        "power": null,
+        "link": 10.31
+      },
+      {
+        "t": 460,
+        "voltage": null,
+        "temperature": 22.79,
+        "power": null,
+        "link": 9.62
+      },
+      {
+        "t": 480,
+        "voltage": null,
+        "temperature": 23.08,
+        "power": null,
+        "link": 9.51
+      },
+      {
+        "t": 500,
+        "voltage": null,
+        "temperature": 22.82,
+        "power": null,
+        "link": 8.31
+      },
+      {
+        "t": 520,
+        "voltage": null,
+        "temperature": 22.36,
+        "power": null,
+        "link": 8.38
+      },
+      {
+        "t": 540,
+        "voltage": null,
+        "temperature": 22.5,
+        "power": null,
+        "link": 7.4
+      },
+      {
+        "t": 560,
+        "voltage": null,
+        "temperature": 22.14,
+        "power": null,
+        "link": 6.5
+      },
+      {
+        "t": 580,
+        "voltage": null,
+        "temperature": 22.08,
+        "power": null,
+        "link": 5.82
+      }
+    ]
+  },
+  {
+    "id": "GS-104",
+    "title": "Quiet channels",
+    "note": "No resets observed.",
+    "rows": [
+      {
+        "t": 0,
+        "voltage": 27.2,
+        "temperature": 22.01,
+        "power": 66.66,
+        "link": 5.76
+      },
+      {
+        "t": 20,
+        "voltage": 27.27,
+        "temperature": 22.08,
+        "power": 66.18,
+        "link": 6.85
+      },
+      {
+        "t": 40,
+        "voltage": 27.29,
+        "temperature": 22.7,
+        "power": 67.09,
+        "link": 7.28
+      },
+      {
+        "t": 60,
+        "voltage": 27.31,
+        "temperature": 22.97,
+        "power": 68.72,
+        "link": 7.81
+      },
+      {
+        "t": 80,
+        "voltage": 27.37,
+        "temperature": 23.08,
+        "power": 68.37,
+        "link": 8.64
+      },
+      {
+        "t": 100,
+        "voltage": 27.39,
+        "temperature": 22.93,
+        "power": 70.97,
+        "link": 9.01
+      },
+      {
+        "t": 120,
+        "voltage": 27.2,
+        "temperature": 23.32,
+        "power": 68.88,
+        "link": 10.25
+      },
+      {
+        "t": 140,
+        "voltage": 27.21,
+        "temperature": 23.35,
+        "power": 70.47,
+        "link": 10.94
+      },
+      {
+        "t": 160,
+        "voltage": 27.38,
+        "temperature": 23.29,
+        "power": 71.2,
+        "link": 11.11
+      },
+      {
+        "t": 180,
+        "voltage": 27.31,
+        "temperature": 23.77,
+        "power": 71.36,
+        "link": 11.81
+      },
+      {
+        "t": 200,
+        "voltage": 27.3,
+        "temperature": 23.67,
+        "power": 71.61,
+        "link": 12.16
+      },
+      {
+        "t": 220,
+        "voltage": 27.28,
+        "temperature": 23.61,
+        "power": 71.05,
+        "link": 12.25
+      },
+      {
+        "t": 240,
+        "voltage": 27.3,
+        "temperature": 24.08,
+        "power": 72.39,
+        "link": 12.75
+      },
+      {
+        "t": 260,
+        "voltage": 27.37,
+        "temperature": 23.84,
+        "power": 72.55,
+        "link": 12.95
+      },
+      {
+        "t": 280,
+        "voltage": 27.29,
+        "temperature": 24.05,
+        "power": 71.7,
+        "link": 12.72
+      },
+      {
+        "t": 300,
+        "voltage": 27.31,
+        "temperature": 24.02,
+        "power": 71.51,
+        "link": 12.69
+      },
+      {
+        "t": 320,
+        "voltage": 27.4,
+        "temperature": 23.74,
+        "power": 73.25,
+        "link": 13.04
+      },
+      {
+        "t": 340,
+        "voltage": 27.35,
+        "temperature": 23.76,
+        "power": 71.9,
+        "link": 12.9
+      },
+      {
+        "t": 360,
+        "voltage": 27.31,
+        "temperature": 24.09,
+        "power": 70.53,
+        "link": 12.16
+      },
+      {
+        "t": 380,
+        "voltage": 27.28,
+        "temperature": 23.99,
+        "power": 70.44,
+        "link": 11.69
+      },
+      {
+        "t": 400,
+        "voltage": 27.32,
+        "temperature": 23.48,
+        "power": 71.9,
+        "link": 11.68
+      },
+      {
+        "t": 420,
+        "voltage": 27.32,
+        "temperature": 23.76,
+        "power": 69.64,
+        "link": 10.77
+      },
+      {
+        "t": 440,
+        "voltage": 27.29,
+        "temperature": 23.21,
+        "power": 70.15,
+        "link": 10.61
+      },
+      {
+        "t": 460,
+        "voltage": 27.37,
+        "temperature": 23.01,
+        "power": 68.62,
+        "link": 10.11
+      },
+      {
+        "t": 480,
+        "voltage": 27.33,
+        "temperature": 22.85,
+        "power": 70.98,
+        "link": 9.78
+      },
+      {
+        "t": 500,
+        "voltage": 27.23,
+        "temperature": 23.02,
+        "power": 70.53,
+        "link": 9.05
+      },
+      {
+        "t": 520,
+        "voltage": 27.16,
+        "temperature": 22.73,
+        "power": 68.95,
+        "link": 8.42
+      },
+      {
+        "t": 540,
+        "voltage": 27.28,
+        "temperature": 22.28,
+        "power": 67.72,
+        "link": 6.93
+      },
+      {
+        "t": 560,
+        "voltage": 27.3,
+        "temperature": 22.42,
+        "power": 67.3,
+        "link": 6.49
+      },
+      {
+        "t": 580,
+        "voltage": 27.14,
+        "temperature": 22.33,
+        "power": 67.55,
+        "link": 5.73
+      }
+    ]
+  }
+]

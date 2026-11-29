@@ -1,0 +1,307 @@
+{
+  "id": "LOCAL-01",
+  "title": "GS-101 eclipse exit",
+  "note": "eclipse exit, bus dipped, recovered.",
+  "rows": [
+    {
+      "t": 0,
+      "reset_counter": 1,
+      "bus_voltage": 27.24,
+      "solar_power": 64.02,
+      "battery_temp": 22.7,
+      "link_margin": 5.14,
+      "pointing_error": 0.2,
+      "bus_current": 1.84
+    },
+    {
+      "t": 20,
+      "reset_counter": 1,
+      "bus_voltage": 27.25,
+      "solar_power": 64.71,
+      "battery_temp": 22.81,
+      "link_margin": 5.67,
+      "pointing_error": 0.21,
+      "bus_current": 1.85
+    },
+    {
+      "t": 40,
+      "reset_counter": 1,
+      "bus_voltage": 27.3,
+      "solar_power": 65.06,
+      "battery_temp": 22.91,
+      "link_margin": 6.62,
+      "pointing_error": 0.2,
+      "bus_current": 1.87
+    },
+    {
+      "t": 60,
+      "reset_counter": 1,
+      "bus_voltage": 27.28,
+      "solar_power": 65.23,
+      "battery_temp": 22.96,
+      "link_margin": 7.13,
+      "pointing_error": 0.22,
+      "bus_current": 1.85
+    },
+    {
+      "t": 80,
+      "reset_counter": 1,
+      "bus_voltage": 27.28,
+      "solar_power": 65.91,
+      "battery_temp": 23.12,
+      "link_margin": 7.6,
+      "pointing_error": 0.24,
+      "bus_current": 1.86
+    },
+    {
+      "t": 100,
+      "reset_counter": 1,
+      "bus_voltage": 27.32,
+      "solar_power": 67.06,
+      "battery_temp": 23.11,
+      "link_margin": 8.21,
+      "pointing_error": 0.23,
+      "bus_current": 1.9
+    },
+    {
+      "t": 120,
+      "reset_counter": 1,
+      "bus_voltage": 27.34,
+      "solar_power": 66.77,
+      "battery_temp": 23.17,
+      "link_margin": 8.58,
+      "pointing_error": 0.26,
+      "bus_current": 1.91
+    },
+    {
+      "t": 140,
+      "reset_counter": 1,
+      "bus_voltage": 27.35,
+      "solar_power": 68.3,
+      "battery_temp": 23.29,
+      "link_margin": 8.99,
+      "pointing_error": 0.26,
+      "bus_current": 1.9
+    },
+    {
+      "t": 160,
+      "reset_counter": 1,
+      "bus_voltage": 27.39,
+      "solar_power": 68.91,
+      "battery_temp": 23.32,
+      "link_margin": 9.46,
+      "pointing_error": 0.28,
+      "bus_current": 1.9
+    },
+    {
+      "t": 180,
+      "reset_counter": 1,
+      "bus_voltage": 27.39,
+      "solar_power": 68.23,
+      "battery_temp": 23.42,
+      "link_margin": 9.63,
+      "pointing_error": 0.29,
+      "bus_current": 1.91
+    },
+    {
+      "t": 200,
+      "reset_counter": 1,
+      "bus_voltage": 27.39,
+      "solar_power": 68.94,
+      "battery_temp": 23.45,
+      "link_margin": 10.13,
+      "pointing_error": 0.29,
+      "bus_current": 1.92
+    },
+    {
+      "t": 220,
+      "reset_counter": 1,
+      "bus_voltage": 25.05,
+      "solar_power": 3.24,
+      "battery_temp": 23.45,
+      "link_margin": 10.3,
+      "pointing_error": 0.3,
+      "bus_current": 3.41
+    },
+    {
+      "t": 240,
+      "reset_counter": 1,
+      "bus_voltage": 25.01,
+      "solar_power": 3.68,
+      "battery_temp": 23.48,
+      "link_margin": 10.64,
+      "pointing_error": 0.29,
+      "bus_current": 3.36
+    },
+    {
+      "t": 260,
+      "reset_counter": 1,
+      "bus_voltage": 24.97,
+      "solar_power": 3.65,
+      "battery_temp": 23.49,
+      "link_margin": 10.62,
+      "pointing_error": 0.31,
+      "bus_current": 3.36
+    },
+    {
+      "t": 280,
+      "reset_counter": 1,
+      "bus_voltage": 24.93,
+      "solar_power": 4.43,
+      "battery_temp": 23.55,
+      "link_margin": 10.72,
+      "pointing_error": 0.3,
+      "bus_current": 3.34
+    },
+    {
+      "t": 300,
+      "reset_counter": 1,
+      "bus_voltage": 24.89,
+      "solar_power": 3.6,
+      "battery_temp": 23.52,
+      "link_margin": 10.58,
+      "pointing_error": 0.31,
+      "bus_current": 3.39
+    },
+    {
+      "t": 320,
+      "reset_counter": 1,
+      "bus_voltage": 24.85,
+      "solar_power": 2.09,
+      "battery_temp": 23.54,
+      "link_margin": 10.52,
+      "pointing_error": 0.31,
+      "bus_current": 3.4
+    },
+    {
+      "t": 340,
+      "reset_counter": 1,
+      "bus_voltage": 24.81,
+      "solar_power": 3.15,
+      "battery_temp": 23.53,
+      "link_margin": 10.61,
+      "pointing_error": 0.29,
+      "bus_current": 3.39
+    },
+    {
+      "t": 360,
+      "reset_counter": 1,
+      "bus_voltage": 24.77,
+      "solar_power": 2.64,
+      "battery_temp": 23.44,
+      "link_margin": 10.48,
+      "pointing_error": 0.28,
+      "bus_current": 3.41
+    },
+    {
+      "t": 380,
+      "reset_counter": 1,
+      "bus_voltage": 27.41,
+      "solar_power": 68.48,
+      "battery_temp": 23.5,
+      "link_margin": 10.13,
+      "pointing_error": 0.27,
+      "bus_current": 1.93
+    },
+    {
+      "t": 400,
+      "reset_counter": 1,
+      "bus_voltage": 27.36,
+      "solar_power": 67.89,
+      "battery_temp": 23.42,
+      "link_margin": 9.84,
+      "pointing_error": 0.28,
+      "bus_current": 1.9
+    },
+    {
+      "t": 420,
+      "reset_counter": 1,
+      "bus_voltage": 27.37,
+      "solar_power": 68.34,
+      "battery_temp": 23.34,
+      "link_margin": 9.34,
+      "pointing_error": 0.28,
+      "bus_current": 1.93
+    },
+    {
+      "t": 440,
+      "reset_counter": 1,
+      "bus_voltage": 27.38,
+      "solar_power": 67.7,
+      "battery_temp": 23.32,
+      "link_margin": 8.98,
+      "pointing_error": 0.28,
+      "bus_current": 1.89
+    },
+    {
+      "t": 460,
+      "reset_counter": 1,
+      "bus_voltage": 27.37,
+      "solar_power": 67.03,
+      "battery_temp": 23.19,
+      "link_margin": 8.36,
+      "pointing_error": 0.25,
+      "bus_current": 1.91
+    },
+    {
+      "t": 480,
+      "reset_counter": 1,
+      "bus_voltage": 27.33,
+      "solar_power": 67.02,
+      "battery_temp": 23.21,
+      "link_margin": 8.04,
+      "pointing_error": 0.26,
+      "bus_current": 1.89
+    },
+    {
+      "t": 500,
+      "reset_counter": 1,
+      "bus_voltage": 27.32,
+      "solar_power": 66.03,
+      "battery_temp": 23.13,
+      "link_margin": 7.62,
+      "pointing_error": 0.22,
+      "bus_current": 1.88
+    },
+    {
+      "t": 520,
+      "reset_counter": 1,
+      "bus_voltage": 27.31,
+      "solar_power": 66.54,
+      "battery_temp": 23.04,
+      "link_margin": 6.94,
+      "pointing_error": 0.21,
+      "bus_current": 1.84
+    },
+    {
+      "t": 540,
+      "reset_counter": 1,
+      "bus_voltage": 27.29,
+      "solar_power": 66.27,
+      "battery_temp": 22.93,
+      "link_margin": 6.38,
+      "pointing_error": 0.19,
+      "bus_current": 1.84
+    },
+    {
+      "t": 560,
+      "reset_counter": 1,
+      "bus_voltage": 27.27,
+      "solar_power": 64.71,
+      "battery_temp": 22.83,
+      "link_margin": 5.84,
+      "pointing_error": 0.19,
+      "bus_current": 1.85
+    },
+    {
+      "t": 580,
+      "reset_counter": 1,
+      "bus_voltage": 27.22,
+      "solar_power": 64.97,
+      "battery_temp": 22.74,
+      "link_margin": 5.05,
+      "pointing_error": 0.17,
+      "bus_current": 1.85
+    }
+  ]
+}
