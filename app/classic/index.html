@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pass Review · Spacecraft health</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tools.css">
+  <script defer src="app.js"></script>
+  <script defer src="tools.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Pass Review</div>
+      <span class="mission">Spacecraft health console</span>
+      <div class="masthead-actions">
+        <button class="top-action" id="import-open">Import pass</button>
+        <div id="tool-menu-wrap">
+          <button class="top-action" id="tool-menu-toggle" type="button" aria-label="Tools" title="Tools" aria-expanded="false" aria-controls="tool-menu">
+            <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+          </button>
+          <nav id="tool-menu" aria-label="Assessment tools" hidden>
+            <button type="button" data-tool="inject">Fault injector</button>
+            <button type="button" data-tool="drift">Cross-pass drift</button>
+            <button type="button" data-tool="evidence">Evidence checks</button>
+            <button type="button" data-tool="evaluation">Policy evaluation</button>
+            <button type="button" data-tool="audit">Shift handover</button>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="frame">
+    <div class="pass-row">
+      <div><div class="eyebrow"><span id="source-label">Synthetic pass</span> <span class="slash">/</span> <span id="pass-id"></span></div>
+        <h1 id="pass-title">Pass assessment</h1></div>
+      <label class="pass-picker">Select pass <select id="pass-select"></select></label>
+    </div>
+    <section class="assessment" id="assessment" aria-label="Original assessment">
+      <div><div class="eyebrow">Original assessment</div><div id="severity" class="severity"></div><div class="certainty" id="certainty"></div></div>
+      <div class="action-box"><div class="eyebrow">Recommended next check</div><p id="action"></p></div>
+      <div class="review-box"><button class="primary" id="review-toggle">Review decision</button><span id="review-status">Human confirmation required</span></div>
+    </section>
+    <div class="workspace">
+      <section class="panel telemetry-panel">
+        <div class="panel-heading"><div><h2>Telemetry</h2><p>Elapsed time from acquisition</p></div><span class="unit-tag">20 s cadence</span></div>
+        <div class="chart-grid" id="charts"></div>
+        <div class="chart-legend"><span><i class="sample-line"></i>Measured</span><span><i class="limit-line"></i>Hard limit</span><span><i class="gap-fill"></i>Missing</span><span class="overlay-key" hidden><i class="solar-fill"></i>Low solar power</span><span class="overlay-key" hidden><i class="trend-point"></i>Sustained trend</span></div>
+        <details class="sample-disclosure" id="additional-channels"><summary>Additional channels and overlays</summary><label class="overlay-toggle"><input type="checkbox" id="chart-overlays"> Mark low solar power and sustained trends on all charts</label><div class="chart-grid" id="additional-charts"></div></details>
+        <details class="sample-disclosure"><summary>Inspect sample values</summary><div class="table-scroll" id="samples"></div></details>
+      </section>
+      <div class="reasoning">
+        <section class="panel note-panel"><div class="panel-heading"><h2>Operator note</h2><button class="text-button" id="compare-toggle">Compare notes <span aria-hidden="true">↗</span></button></div><blockquote id="original-note"></blockquote><div class="signals" id="note-signals"></div><details id="note-detail"><summary>Inspect parsed note</summary><div id="parsed-claims"></div></details></section>
+        <section class="panel evidence-panel"><h2>Decision evidence</h2><div id="hard-hits"></div><div id="conflicts"></div><ul id="evidence" class="evidence-list"></ul><div id="unknowns"></div></section>
+      </div>
+    </div>
+    <section class="panel history" id="history" hidden><div class="panel-heading"><h2>Human review history</h2><button class="text-button" id="export-review">Export review</button></div><div id="history-list"></div></section>
+  </main>
+  <dialog id="compare-dialog" aria-labelledby="compare-heading">
+    <div class="dialog-head"><div><div class="eyebrow">Same telemetry <span class="slash">/</span> <span class="dialog-pass"></span></div><h2 id="compare-heading">Compare operator notes</h2></div><button class="close" aria-label="Close comparison" data-close>×</button></div>
+    <div class="comparison">
+      <section><h3>Original note</h3><blockquote id="compare-original"></blockquote><div id="original-result"></div></section>
+      <section><label class="field-heading" for="alternate-note">Alternative note</label><textarea id="alternate-note" rows="3" maxlength="4000"></textarea>
+        <div class="compare-tools"><button class="text-button" id="reset-example">Use reset report</button><button class="text-button" id="restore-note">Restore original</button></div>
+        <div id="alternative-result"></div></section>
+    </div>
+    <div class="dialog-foot" id="comparison-change" aria-live="polite"></div>
+  </dialog>
+  <dialog id="review-dialog" class="narrow" aria-labelledby="review-heading">
+    <div class="dialog-head"><div><div class="eyebrow">Operator decision <span class="slash">/</span> <span class="dialog-pass"></span></div><h2 id="review-heading">Review original assessment</h2></div><button class="close" aria-label="Close review" data-close>×</button></div>
+    <form id="review-form"><p id="review-context"></p><label>Operator initials<input id="review-initials" required maxlength="12" autocomplete="off"></label><label>Operator disposition<select id="decision-level"></select></label>
+      <label><span id="reason-label">Review note (optional)</span><textarea id="decision-reason" rows="3" maxlength="2000"></textarea></label>
+      <label class="hard-ack-row" id="hard-ack-row" hidden><input type="checkbox" id="hard-ack"> I acknowledge the recorded hard-limit crossing.</label>
+      <div class="notice" id="decision-help"></div><p id="review-error" role="alert"></p><button class="primary" id="save-decision" type="submit">Save decision</button></form>
+  </dialog>
+  <dialog id="import-dialog" class="narrow" aria-labelledby="import-heading">
+    <div class="dialog-head"><div><div class="eyebrow">Local JSON file</div><h2 id="import-heading">Import one pass</h2></div><button class="close" aria-label="Close import" data-close>×</button></div>
+    <div class="dialog-body"><p>Use the fictional mission’s units and 20-second grid. Use <code>null</code> for a missing reading or omit the time slot.</p>
+      <details><summary>See file format</summary><pre>{"id":"local-01","title":"Evening pass",
+ "note":"No resets observed.",
+ "rows":[{"t":0,"bus_voltage":27.1,
+          "battery_temp":24,"solar_power":61,
+          "link_margin":13}]}</pre><p>Use a unique ID and times from 0 to 580 seconds. Optional channels are bus_current, pointing_error and reset_counter. Maximum file size is 256 KiB.</p></details>
+      <label class="file-label">Pass file<input type="file" id="pass-file" accept=".json,application/json"></label><div id="import-status" role="alert"></div></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
