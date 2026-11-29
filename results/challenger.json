@@ -1,0 +1,1248 @@
+{
+  "scope": "Evaluation only. Predict the scenario's intended urgency from handover text alone.",
+  "training": {
+    "split": "lexicon",
+    "n_available": 190,
+    "n_used": 181,
+    "excluded_empty": 9,
+    "unique_wordings": 23,
+    "vocabulary_size": 54,
+    "majority": "WATCH",
+    "class_counts": {
+      "ROUTINE": 47,
+      "WATCH": 56,
+      "REVIEW": 38,
+      "URGENT": 40
+    }
+  },
+  "test": {
+    "split": "held_out",
+    "n": 190,
+    "unique_wordings_including_blank": 27,
+    "empty_notes": 3,
+    "no_development_words": 61,
+    "shared_complete_wordings_with_training": 0
+  },
+  "levels": [
+    "ROUTINE",
+    "WATCH",
+    "REVIEW",
+    "URGENT"
+  ],
+  "model": {
+    "n": 190,
+    "matched": 76,
+    "mean_ordinal_error": 0.7737,
+    "distance_counts": {
+      "0": 76,
+      "1": 82,
+      "2": 31,
+      "3": 1
+    },
+    "confusion_expected_by_predicted": {
+      "ROUTINE": {
+        "ROUTINE": 3,
+        "WATCH": 40,
+        "REVIEW": 7,
+        "URGENT": 0
+      },
+      "WATCH": {
+        "ROUTINE": 4,
+        "WATCH": 47,
+        "REVIEW": 9,
+        "URGENT": 0
+      },
+      "REVIEW": {
+        "ROUTINE": 0,
+        "WATCH": 23,
+        "REVIEW": 17,
+        "URGENT": 0
+      },
+      "URGENT": {
+        "ROUTINE": 1,
+        "WATCH": 24,
+        "REVIEW": 6,
+        "URGENT": 9
+      }
+    }
+  },
+  "baseline": {
+    "n": 190,
+    "matched": 60,
+    "mean_ordinal_error": 0.8947,
+    "distance_counts": {
+      "0": 60,
+      "1": 90,
+      "2": 40,
+      "3": 0
+    },
+    "confusion_expected_by_predicted": {
+      "ROUTINE": {
+        "ROUTINE": 0,
+        "WATCH": 50,
+        "REVIEW": 0,
+        "URGENT": 0
+      },
+      "WATCH": {
+        "ROUTINE": 0,
+        "WATCH": 60,
+        "REVIEW": 0,
+        "URGENT": 0
+      },
+      "REVIEW": {
+        "ROUTINE": 0,
+        "WATCH": 40,
+        "REVIEW": 0,
+        "URGENT": 0
+      },
+      "URGENT": {
+        "ROUTINE": 0,
+        "WATCH": 40,
+        "REVIEW": 0,
+        "URGENT": 0
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "nominal_clean-11",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-12",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "nominal_clean-13",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-14",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-15",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "nominal_clean-16",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-17",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-18",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-19",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "nominal_clean-20",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-11",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-12",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_benign-13",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-14",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-15",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-16",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-17",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_benign-18",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-19",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_benign-20",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-11",
+      "expected": "ROUTINE",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_with_note-12",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_with_note-13",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-14",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-15",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-16",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-17",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_with_note-18",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "eclipse_dip_with_note-19",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "eclipse_dip_with_note-20",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-11",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-12",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-13",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-14",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-15",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-16",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-17",
+      "expected": "ROUTINE",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "benign_shorthand_note-18",
+      "expected": "ROUTINE",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "benign_shorthand_note-19",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "benign_shorthand_note-20",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-11",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-12",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "slow_drift_within_gate-13",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-14",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "slow_drift_within_gate-15",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-16",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-17",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-18",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "slow_drift_within_gate-19",
+      "expected": "ROUTINE",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "slow_drift_within_gate-20",
+      "expected": "ROUTINE",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-11",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_station-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-13",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-14",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_station-15",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_station-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-18",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_station-19",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_station-20",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-11",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "resets_text_only-13",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-14",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-15",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-18",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-19",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_text_only-20",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "packet_gaps-11",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "packet_gaps-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-13",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-14",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-15",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-18",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-19",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "packet_gaps-20",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-11",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-13",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-14",
+      "expected": "WATCH",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-15",
+      "expected": "WATCH",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-18",
+      "expected": "WATCH",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-19",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "alarmed_note_clean_telemetry-20",
+      "expected": "WATCH",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-11",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-13",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-14",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-15",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-18",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-19",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_sag_trend-20",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-11",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-12",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-13",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-14",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-15",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-16",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-17",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-18",
+      "expected": "WATCH",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-19",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_heating_trend-20",
+      "expected": "WATCH",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-11",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-12",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-13",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-14",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_pointing-15",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_pointing-16",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-17",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-18",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "link_fade_pointing-19",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "link_fade_pointing-20",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-11",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-12",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-13",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-14",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-15",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-16",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-17",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-18",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-19",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "resets_numeric_burst-20",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-11",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-12",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-13",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-14",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "multi_channel_trend-15",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-16",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-17",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-18",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-19",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "multi_channel_trend-20",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-11",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-12",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-13",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-14",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-15",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-16",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-17",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-18",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-19",
+      "expected": "REVIEW",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "projected_breach-20",
+      "expected": "REVIEW",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-11",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-12",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-13",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-14",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-15",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-16",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-17",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-18",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-19",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "bus_undervoltage_hard-20",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-11",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-12",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-13",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-14",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": true
+    },
+    {
+      "id": "battery_overtemp_hard-15",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-16",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-17",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-18",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-19",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "battery_overtemp_hard-20",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-11",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-12",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-13",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-14",
+      "expected": "URGENT",
+      "predicted": "REVIEW",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-15",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-16",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-17",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-18",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-19",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "single_sample_spike_hard-20",
+      "expected": "URGENT",
+      "predicted": "WATCH",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-11",
+      "expected": "URGENT",
+      "predicted": "ROUTINE",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-12",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-13",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-14",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-15",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-16",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-17",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-18",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-19",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    },
+    {
+      "id": "calm_note_with_fault-20",
+      "expected": "URGENT",
+      "predicted": "URGENT",
+      "no_known_words": false
+    }
+  ]
+}
